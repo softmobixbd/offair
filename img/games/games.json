@@ -198,6 +198,42 @@
     "blurb": "Pull back, let fly and bring every mole fort crashing down."
   },
   {
+    "id": "tower",
+    "title": "Power Tower",
+    "category": "puzzle",
+    "categoryLabel": "Puzzle",
+    "color": "#45D483",
+    "ink": "#06301A",
+    "blurb": "Beat the weaker monsters first, take their power and climb to the treasure at the top."
+  },
+  {
+    "id": "gems",
+    "title": "Gem Garden",
+    "category": "puzzle",
+    "categoryLabel": "Puzzle",
+    "color": "#FF4D6D",
+    "ink": "#3A0614",
+    "blurb": "Swap gems to match three or more, make dazzling specials and clear every garden goal."
+  },
+  {
+    "id": "turf",
+    "title": "Turf Takeover",
+    "category": "arcade",
+    "categoryLabel": "Arcade",
+    "color": "#3FA2FF",
+    "ink": "#06233F",
+    "blurb": "Send your critters marching from burrow to burrow and take the whole island from rival colonies."
+  },
+  {
+    "id": "prism",
+    "title": "Prism Defense",
+    "category": "arcade",
+    "categoryLabel": "Arcade",
+    "color": "#7B5CFF",
+    "ink": "#14083F",
+    "blurb": "Guard the crystal core: pick power cards as you level up and shatter the shapes closing in."
+  },
+  {
     "id": "sortiva",
     "title": "Sortiva",
     "category": "puzzle",
